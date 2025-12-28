@@ -1,0 +1,9 @@
+{
+  "navigationBarBackgroundColor": "#174ADD",
+  "navigationBarTextStyle": "white",
+  "navigationBarTitleText": "互动交流发帖详情",
+  "usingComponents": {
+    "uni-popup": "/components/uni-popup/uni-popup",
+    "user-reply": "/components/forum-reply/forum-reply"
+  }
+}
